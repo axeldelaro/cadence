@@ -1,0 +1,27 @@
+{
+  "name": "Cadence — Défis Pompes, Tractions & Gainage",
+  "short_name": "Cadence",
+  "description": "Défis pompes, tractions et gainage avec chronomètres précis, Tabata, Bring Sally Up et lecteur de musique local.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#121211",
+  "theme_color": "#121211",
+  "lang": "fr-FR",
+  "categories": ["fitness", "sports"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

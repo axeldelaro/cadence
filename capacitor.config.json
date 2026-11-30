@@ -1,0 +1,10 @@
+{
+  "appId": "com.axeldelaro.cadence",
+  "appName": "Cadence",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#121211",
+    "allowMixedContent": true,
+    "captureInput": true
+  }
+}
